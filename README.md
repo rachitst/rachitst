@@ -1,97 +1,121 @@
-<!----------------------------------- Heading Section ------------------------------------>
+<div align="center">
+  <a href="https://rachit-chheda.netlify.app/">
+    <img src="assets/banner.svg" width="100%" alt="Rachit Chheda. Software Engineer and Full-Stack Developer. SPIT 2027, CGPA 9.3. Barclays Technology Intern 2026. Six hackathon podiums." />
+  </a>
+</div>
+
 <p align="center">
-
-  ![GitHub Cover](https://github.com/rachitst/rachitst/blob/main/Black%20Minimal%20Motivation%20Quote%20LinkedIn%20Banner.png?raw=true)
-</p>
-<h1 align="center">Hi 👋, I'm Rachit Manish Chheda</h1>
-<h3 align="center">A passionate developer from India <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Designer.gif" height="44px"></h3>
-<br>
-<img align = "right" alt="coding" width="400" src="https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif" >
-
-- 🔭 I’m currently working on *Full Stack Development projects*
-- 🌱 I’m currently learning *DevOps*
-- 👯 I’m looking to collaborate on *Real World Problems and Web Development Projects*
-- 🤝 I’m looking for help with *Open source Contribution*
-- 💬 Ask me about *MERN, Javascript, Database*
-- 📫 How to reach me *rachitchheda16@gmail.com*
-- ⚡ Fun fact *I ❤️ food, travelling and Dogs 🐶*
-
-<br>
-<h3 align="left">Connect with me: <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Handshake.gif" height="32px"></h3>
-<!-- <p align="left">
-<a href="https://twitter.com/rachitchheda_16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="rachitchheda_16" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/rachit-chheda-a1224124a/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/rachit-chheda-a1224124a/" height="30" width="40" /></a>
-<a href="https://instagram.com/rachitchheda_16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="rachitchheda_16" height="30" width="40" /></a>
-<a href="https://hashnode.com/@rachitchheda16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="@rachitchheda16" height="30" width="40" /></a>
-<a href="https://medium.com/@rachitchheda16" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@rachitchheda16" height="30" width="40" /></a>
-<a href="mailto:rachitchheda16@gmail.com">
-    <img align="left"src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p> -->
-
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/rachit-chheda-a1224124a/" target="_blank" >
-  <img align="left"  src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-<a href="https://twitter.com/rachitchheda_16" target="_blank" >
-    <img align="left" src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
-  </a>
-  <a href="https://medium.com/@rachitchheda16">
-    <img align="left" src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-  </a>
-<a href="https://hashnode.com/@rachitchheda16" target="_blank">
-    <img align="left"  src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/rachitchheda_16" target="_blank">
-    <img align="left"  src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="mailto:rachitchheda16@gmail.com">
-    <img align="left" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  
-<br>
-<br>
-<br>
-
-<h3 align="left">Languages and Tools: </h3>
-<!-- <p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p> -->
-
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-
-<!--<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rachitst&show_icons=true&locale=en&layout=compact" alt="rachitst" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=rachitst&show_icons=true&locale=en" alt="rachitst" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rachitst&" alt="rachitst" /></p>-->
-
-
-<br>
- <p align="center" >
- <a href="#"><img alt="Rachit Chheda's Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=rachitst&theme=react&hide_border=false&include_all_commits=true&count_private=true&layout=compact" /></a></p>
-
-## 📊 My Github Stats <img src="https://user-images.githubusercontent.com/76244600/130684889-4425a8ef-53ba-48f3-9433-871976fba0e9.gif" height="45px">
-
-  
-<p align="center">
-  <a href="#">
-    <img
-      alt="Rachit Chheda's streak"
-      src="https://streak-stats.demolab.com/?user=rachitst&theme=react&hide_border=false"
-    />
-  </a>
-</p>
-    
-<p align="center" >
-  <a href="https://github.com/rachitst/github-readme-stats">
-    <img align="center"
-         src="https://github-readme-stats.shion.dev/api?username=rachitst&theme=react&show_icons=true&hide_border=false&include_all_commits=true&count_private=true"
-         alt="Rachit Chheda's GitHub Stats" />
-  </a>
+  <a href="https://rachit-chheda.netlify.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rachit-chheda-a1224124a/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
+  <a href="mailto:rachitchheda16@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email" /></a>
 </p>
 
+I'm a Computer Engineering student at SPIT Mumbai who likes taking an idea all the way to a deployed product. Lately that has meant [Finora](https://pbip.duckdns.org), a simulated retail bank with a real fraud engine behind every payment, and a summer on the technology side of Barclays in Pune, which ended with an invitation to return through the 2027 Technology Developer Graduate Programme.
+
+<img src="assets/glance.svg" width="100%" alt="At a glance: 9.3 CGPA in B.E. Computer Engineering at SPIT Mumbai. 96.33% in the Diploma in Computer Engineering at Government Polytechnic Mumbai. Six hackathon podiums including a national-level win. Pre-placement offer invitation for the Barclays 2027 Technology Developer Graduate Programme." />
+
+<img src="assets/quote.svg" width="100%" alt="Hackathons taught me to ship in 24 hours. Production taught me why the 25th hour matters." />
 
 <br />
 
-  ### <h1><p align ="center"> Have a great day <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" height="25px">
-<!--
-<h3 align="center">Support:</h3>
-<p align ="center"> <a href="https://www.buymeacoffee.com/https://www.buymeacoffee.com/rachitchheda_16"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="https://www.buymeacoffee.com/rachitchheda_16" /></a></p><br><br>-->
+<img src="assets/section-journey.svg" width="100%" alt="Journey" />
 
+<img src="assets/timeline.svg" width="100%" alt="Timeline. 2021 to 2024: Diploma in Computer Engineering at Government Polytechnic Mumbai, 96.33%. 2023 to 2025: internships at Pineapple Design, Brave AI Labs and KnitKnot Technologies. August 2024: joined SPIT Mumbai for B.E. Computer Engineering, CGPA 9.3. 2025: six hackathon podiums including the national-level TechHorizon 2025 win. 2025 to 2026: shipped SpectraGuard, FinSync, KindHearts, ExamShield and Finora. June to August 2026: Technology Intern at Barclays. 2027: pre-placement offer invitation for the Barclays Technology Developer Graduate Programme." />
+
+<br />
+
+<img src="assets/section-projects.svg" width="100%" alt="Featured projects" />
+
+<a href="https://pbip.duckdns.org">
+  <img src="assets/project-finora.svg" width="100%" alt="Finora (PBIP, Personal Banking Intelligence Platform). A simulated retail bank with a double-entry ledger, idempotent payments, a hybrid fraud engine, an MFA-protected staff console and an AI assistant. FastAPI, React, TypeScript, PostgreSQL, LightGBM, Docker, Oracle Cloud." />
+</a>
+
+<p align="center">
+  <b>Finora</b> &nbsp; <a href="https://pbip.duckdns.org">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/rachitst/pbip">Repository</a>
+</p>
+
+<p align="center">
+  <a href="https://kind-hearts-rachit.vercel.app/"><img src="assets/project-hopebridge.svg" width="49.4%" alt="HopeBridge, national-level winner at TechHorizon 2025. Goods-based donations with zero direct fund transfers, now live as KindHearts. MERN, TypeScript, multi-agent LLM, Opik." /></a>
+  <a href="https://spectra-guard.vercel.app/"><img src="assets/project-spectraguard.svg" width="49.4%" alt="SpectraGuard, an AI code security auditor that runs four-layer scans on GitHub repositories. React, Node.js, Express, PostgreSQL." /></a>
+</p>
+
+<p align="center">
+  <b>HopeBridge</b> &nbsp; <a href="https://kind-hearts-rachit.vercel.app/">Live as KindHearts</a>
+  &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <b>SpectraGuard</b> &nbsp; <a href="https://spectra-guard.vercel.app/">Live demo</a> &nbsp;·&nbsp; <a href="https://github.com/rachitst/SpectraGuard-Frontend">Repository</a>
+</p>
+
+<p align="center">
+  <a href="https://examshield-theta.vercel.app/"><img src="assets/project-examshield.svg" width="49.4%" alt="ExamShield, a local-first exam platform with server-authoritative timing, session recovery, face verification and audit logging. React, TypeScript, Supabase, IndexedDB." /></a>
+  <a href="https://finsync-rachit.vercel.app/"><img src="assets/project-finsync.svg" width="49.4%" alt="FinSync, an M&amp;A deal screening platform with a Financial Synergy Score and an HHI-based Regulatory Risk Score. React, FastAPI, Python, PostgreSQL." /></a>
+</p>
+
+<p align="center">
+  <b>ExamShield</b> &nbsp; <a href="https://examshield-theta.vercel.app/">Live demo</a>
+  &nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <b>FinSync</b> &nbsp; <a href="https://finsync-rachit.vercel.app/">Live demo</a>
+</p>
+
+<br />
+
+<img src="assets/section-hackathons.svg" width="100%" alt="Hackathons" />
+
+| Hackathon | Result | What we built |
+|---|---|---|
+| **TechHorizon 2025** (national level) | **Winner** | HopeBridge, a transparent donor, NGO and supplier platform. [Live as KindHearts](https://kind-hearts-rachit.vercel.app/) |
+| **Technova** | **Domain Winner** | WealthWise, an AI-powered financial advisor. [Live demo](https://wealth-wise-leo.vercel.app/) |
+| **SE Hack, SPIT** | **Domain Winner**, Web Dev | Doraemon, real-time inventory management on MERN and Socket.IO. [Repository](https://github.com/rachitst/se-hack-t26) |
+| **Err 404 6.0** | 1st Runner-Up | HealthMate, a BioGPT-powered medical chatbot. [Live demo](https://healthmate-rachit.vercel.app/) |
+| **Frontend Odyssey** | 2nd Runner-Up | CodeCore, gamified DSA learning integrated with LeetCode. [Live demo](https://code-core.netlify.app/) |
+| **CodeFolio, SPIT** | 2nd Runner-Up | A developer portfolio showcase. [Live](https://rachit-chheda.netlify.app/) |
+
+<br />
+
+<img src="assets/section-skills.svg" width="100%" alt="Toolbox" />
+
+<img src="assets/skills.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, Java, Kotlin, SQL. Frontend: React, Next.js, Angular, Redux, Tailwind CSS. Backend: Node.js, Express, FastAPI, Spring Boot, GraphQL, Socket.IO. Data: PostgreSQL, MongoDB, MySQL, Redis. AI and ML: LightGBM, scikit-learn, PyTorch, LangGraph, RAG. DevOps: Docker, Kubernetes, OpenShift, GitHub Actions, Jenkins, SonarQube." />
+
+<br />
+
+<img src="assets/section-activity.svg" width="100%" alt="GitHub activity" />
+
+<a href="https://github.com/rachitst?tab=overview">
+  <img src="assets/stats/streak.svg" width="100%" alt="Contribution streak card with the owl mascot: current streak, longest streak and total contributions for rachitst" />
+</a>
+
+<p align="center">
+  <img src="assets/stats/overview.svg" width="49.4%" alt="GitHub profile statistics for rachitst" />
+  <img src="assets/stats/languages.svg" width="49.4%" alt="Top programming languages across rachitst's public repositories" />
+</p>
+
+<img src="assets/stats/activity.svg" width="100%" alt="Daily contributions for rachitst over the last 30 days" />
+
+<sub>These cards are drawn from the GitHub API by a small <a href=".github/workflows/profile-stats.yml">workflow</a> in this repository and refreshed twice a day. The owl sits beside my contribution data; the official calendar lives on <a href="https://github.com/rachitst?tab=overview">my profile overview</a>.</sub>
+
+<details>
+<summary>Meet the owl</summary>
+<br />
+<img src="assets/owl-moods.svg" width="100%" alt="The owl mascot has four moods that follow the contribution streak: resting with no active streak, heads down at one to two days, on a roll at three to six days, and blazing at seven days or more." />
+</details>
+
+<details>
+<summary>Streak from an independent service</summary>
+<br />
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rachitst&background=0A1633&border=1E3A7D&stroke=1E3A7D&ring=3B82F6&fire=FBBF24&currStreakNum=EDF3FF&sideNums=EDF3FF&currStreakLabel=7CB7FF&sideLabels=9DB0D6&dates=9DB0D6" alt="GitHub streak for rachitst from streak-stats.demolab.com" />
+</p>
+<sub>Served by <a href="https://github.com/DenverCoder1/github-readme-streak-stats">github-readme-streak-stats</a>. It can count days slightly differently, and if it is offline the cards above still work.</sub>
+</details>
+
+<br />
+
+<img src="assets/section-connect.svg" width="100%" alt="Connect" />
+
+<p align="center">
+  <a href="https://rachit-chheda.netlify.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio: rachit-chheda.netlify.app" /></a>
+  <a href="https://www.linkedin.com/in/rachit-chheda-a1224124a/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn: rachit-chheda" /></a>
+  <a href="https://github.com/rachitst"><img src="assets/btn-github.svg" height="46" alt="GitHub: rachitst" /></a>
+  <a href="mailto:rachitchheda16@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email: rachitchheda16@gmail.com" /></a>
+</p>
+
+<img src="assets/footer.svg" width="100%" alt="Thanks for stopping by." />
