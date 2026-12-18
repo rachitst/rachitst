@@ -91,7 +91,7 @@
 <img src="assets/stats/activity.svg" width="100%" alt="Daily contributions for rachitst over the last 30 days" />
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rachitst&background=0A1633&border=1E3A7D&stroke=1E3A7D&ring=3B82F6&fire=FBBF24&currStreakNum=EDF3FF&sideNums=EDF3FF&currStreakLabel=7CB7FF&sideLabels=9DB0D6&dates=9DB0D6&border_radius=16" alt="GitHub streak for rachitst" />
+  <img src="https://streak-stats.demolab.com/?user=rachitst&background=161B22&border=30363D&stroke=30363D&ring=58A6FF&fire=E3B341&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=16" alt="GitHub streak for rachitst" />
 </p>
 
 <br />

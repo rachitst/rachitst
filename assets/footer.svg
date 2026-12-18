@@ -11,7 +11,7 @@
 @keyframes zz{0%,100%{opacity:.35;transform:translateY(0)}50%{opacity:1;transform:translateY(-5px)}}
 @keyframes flick{0%,100%{transform:scale(1)}50%{transform:scale(1.08,1.16)}}
 @media (prefers-reduced-motion:reduce){.blink,.bob,.zz,.flick{animation:none}}</style>
-<rect x="0.5" y="0.5" width="839" height="115" rx="16" fill="#0B1A3C" stroke="#1C3470"/>
+<rect x="0.5" y="0.5" width="839" height="115" rx="16" fill="#161B22" stroke="#30363D"/>
 
 <g transform="translate(30 10) scale(0.42)"><g>
 <path d="M50 62L38 14L86 44Z" fill="#1D4ED8"/><path d="M150 62L162 14L114 44Z" fill="#1D4ED8"/>
@@ -27,6 +27,6 @@
 <path d="M100 106L91 116Q100 128 109 116Z" fill="#FBBF24"/>
 <rect x="70" y="190" width="24" height="10" rx="5" fill="#FBBF24"/><rect x="106" y="190" width="24" height="10" rx="5" fill="#FBBF24"/><text x="150" y="52" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#7CB7FF" class="zz" style="animation-delay:0s">z</text><text x="166" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="700" fill="#7CB7FF" class="zz" style="animation-delay:0.5s">z</text><text x="184" y="12" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#7CB7FF" class="zz" style="animation-delay:1s">z</text>
 </g></g>
-<text x="140" y="65" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#EDF3FF" text-anchor="start">Thanks for stopping by.</text>
-<text x="808" y="64" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#7CB7FF" text-anchor="end">rachitst</text>
+<text x="140" y="65" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="700" fill="#F0F6FC" text-anchor="start">Thanks for stopping by.</text>
+<text x="808" y="64" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="400" fill="#9DA7B3" text-anchor="end">rachitst</text>
 </svg>

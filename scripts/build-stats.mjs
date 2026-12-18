@@ -94,11 +94,11 @@ ${text(270, 70, say, { size: 19, weight: 700 })}
 ${cols
   .map(
     ([big, label], i) => `<rect x="${270 + i * 180 + 0.5}" y="104.5" width="163" height="86" rx="12" fill="${C.bg0}" stroke="${C.line}"/>
-${text(270 + i * 180 + 18, 146, big, { size: 32, weight: 800, fill: i === 0 ? C.sky : C.text })}
+${text(270 + i * 180 + 18, 146, big, { size: 32, weight: 800, fill: i === 0 ? C.green : C.text })}
 ${text(270 + i * 180 + 18, 170, label, { size: 11.5, fill: C.mute })}`
   )
   .join('')}
-${text(270, 218, stamp, { size: 11.5, fill: '#7F96C4' })}`;
+${text(270, 218, stamp, { size: 11.5, fill: C.mute })}`;
   save(
     OUT + 'streak.svg',
     svg(W, 240, body, {
@@ -133,7 +133,7 @@ ${text(x0 - 10, y + 4, t, { size: 11, font: MONO, fill: C.mute, anchor: 'end' })
     const x = x0 + i * step + (step - bw) / 2;
     if (d.contributionCount > 0) {
       const r = Math.min(4, h);
-      body += `<path d="M${x} ${y0}V${y0 - h + r}Q${x} ${y0 - h} ${x + r} ${y0 - h}H${x + bw - r}Q${x + bw} ${y0 - h} ${x + bw} ${y0 - h + r}V${y0}Z" fill="${C.blue}"><title>${label(d.date)}: ${d.contributionCount}</title></path>`;
+      body += `<path d="M${x} ${y0}V${y0 - h + r}Q${x} ${y0 - h} ${x + r} ${y0 - h}H${x + bw - r}Q${x + bw} ${y0 - h} ${x + bw} ${y0 - h + r}V${y0}Z" fill="${C.green}"><title>${label(d.date)}: ${d.contributionCount}</title></path>`;
     } else body += `<circle cx="${x + bw / 2}" cy="${y0 - 5}" r="1.6" fill="${C.sky}" opacity="0.35"><title>${label(d.date)}: 0</title></circle>`;
     if (i === peak && d.contributionCount > 0)
       body += text(x + bw / 2, y0 - h - 7, d.contributionCount, { size: 11, font: MONO, fill: C.ice, anchor: 'middle' });

@@ -3,19 +3,23 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 
+// Neutral graphite surfaces with a small set of accents (GitHub's own dark palette),
+// so the cards sit naturally on a GitHub page. The owl is the only large blue element.
 export const C = {
-  bg0: '#070D1F',
-  bg1: '#0A1633',
-  bg2: '#0E2459',
-  panel: '#0B1A3C',
-  line: '#1C3470',
-  blue: '#3B82F6',
-  electric: '#2F7BFF',
-  sky: '#7CB7FF',
-  ice: '#DCEAFF',
-  text: '#EDF3FF',
-  mute: '#9DB0D6',
-  amber: '#FBBF24',
+  bg0: '#0D1117',
+  bg1: '#161B22',
+  panel: '#161B22',
+  line: '#30363D',
+  blue: '#58A6FF',
+  green: '#3FB950',
+  amber: '#E3B341',
+  violet: '#A371F7',
+  bronze: '#F0883E',
+  silver: '#C9D1D9',
+  sky: '#9DA7B3',
+  ice: '#C9D1D9',
+  text: '#F0F6FC',
+  mute: '#8B949E',
 };
 
 export const SANS = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
@@ -68,7 +72,7 @@ export function chips(x, y, labels, maxW, o = {}) {
       cx = x;
       cy += h + gap;
     }
-    out += `<rect x="${cx}" y="${cy}" width="${w}" height="${h}" rx="${h / 2}" fill="#17306A"/>`;
+    out += `<rect x="${cx}" y="${cy}" width="${w}" height="${h}" rx="${h / 2}" fill="#21262D" stroke="#30363D"/>`;
     out += text(cx + w / 2, cy + h / 2 + size * 0.36, label, { size, font: MONO, fill: C.ice, anchor: 'middle' });
     cx += w + gap;
   }
@@ -123,7 +127,7 @@ export function owl(state = 'happy', o = {}) {
     const dy = state === 'focused' ? 5 : 0;
     const hi =
       state === 'blazing'
-        ? `<circle cx="${cx + 4}" cy="${88 + dy}" r="5" fill="#fff"/><circle cx="${cx - 5}" cy="${98 + dy}" r="2.5" fill="${C.amber}"/>`
+        ? `<circle cx="${cx + 4}" cy="${88 + dy}" r="5" fill="#fff"/><circle cx="${cx - 5}" cy="${98 + dy}" r="2.5" fill="#FBBF24"/>`
         : `<circle cx="${cx + 4}" cy="${88 + dy}" r="4" fill="#fff"/>`;
     return `<g${animate ? ' class="blink"' : ''}><circle cx="${cx}" cy="${92 + dy}" r="13" fill="${navy}"/>${hi}</g>`;
   };
@@ -136,8 +140,8 @@ export function owl(state = 'happy', o = {}) {
   };
   let extra = '';
   if (state === 'focused')
-    extra = `<rect x="56" y="166" width="88" height="52" rx="7" fill="${navy}" stroke="${C.blue}" stroke-width="2"/>
-<circle cx="100" cy="192" r="6" fill="${C.sky}"/><rect x="44" y="216" width="112" height="8" rx="4" fill="#27468F"/>`;
+    extra = `<rect x="56" y="166" width="88" height="52" rx="7" fill="${navy}" stroke="#3B82F6" stroke-width="2"/>
+<circle cx="100" cy="192" r="6" fill="#7CB7FF"/><rect x="44" y="216" width="112" height="8" rx="4" fill="#27468F"/>`;
   if (state === 'sleeping')
     extra = [
       [150, 52, 15, 0],
@@ -146,31 +150,31 @@ export function owl(state = 'happy', o = {}) {
     ]
       .map(
         ([zx, zy, zs, d]) =>
-          `<text x="${zx}" y="${zy}" font-family="${SANS}" font-size="${zs}" font-weight="700" fill="${C.sky}"${
+          `<text x="${zx}" y="${zy}" font-family="${SANS}" font-size="${zs}" font-weight="700" fill="#7CB7FF"${
             animate ? ` class="zz" style="animation-delay:${d}s"` : ''
           }>z</text>`
       )
       .join('');
   if (state === 'blazing')
     extra = `<g transform="translate(176 46)"><g${animate ? ' class="flick"' : ''}>
-<path d="M0-26C9-13 19-9 15 8C13 20-11 20-13 8C-15-2-7-6-7-16C-3-12 0-16 0-26Z" fill="${C.amber}"/>
+<path d="M0-26C9-13 19-9 15 8C13 20-11 20-13 8C-15-2-7-6-7-16C-3-12 0-16 0-26Z" fill="#FBBF24"/>
 <path d="M0-8C4-2 8 0 6 8C5 13-5 13-6 8C-7 3-3 1 0-8Z" fill="#FEF3C7"/></g></g>`;
   const feet =
     state === 'focused'
       ? ''
-      : `<rect x="70" y="190" width="24" height="10" rx="5" fill="${C.amber}"/><rect x="106" y="190" width="24" height="10" rx="5" fill="${C.amber}"/>`;
+      : `<rect x="70" y="190" width="24" height="10" rx="5" fill="#FBBF24"/><rect x="106" y="190" width="24" height="10" rx="5" fill="#FBBF24"/>`;
   return `<g transform="translate(${x} ${y}) scale(${scale})"><g>
 <path d="M50 62L38 14L86 44Z" fill="#1D4ED8"/><path d="M150 62L162 14L114 44Z" fill="#1D4ED8"/>
-<path d="M50 54L45 30L68 44Z" fill="${C.sky}" opacity="0.55"/><path d="M150 54L155 30L132 44Z" fill="${C.sky}" opacity="0.55"/>
+<path d="M50 54L45 30L68 44Z" fill="#7CB7FF" opacity="0.55"/><path d="M150 54L155 30L132 44Z" fill="#7CB7FF" opacity="0.55"/>
 ${wing('l')}${wing('r')}
 <ellipse cx="100" cy="118" rx="68" ry="76" fill="#2F6BEB"/>
-<ellipse cx="100" cy="152" rx="40" ry="40" fill="${C.ice}"/>
+<ellipse cx="100" cy="152" rx="40" ry="40" fill="#DCEAFF"/>
 <path d="M86 140l6 6 6-6M102 140l6 6 6-6M94 156l6 6 6-6M78 156l6 6 6-6M110 156l6 6 6-6M86 172l6 6 6-6M102 172l6 6 6-6" fill="none" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="70" cy="92" r="27" fill="#F5F9FF"/><circle cx="130" cy="92" r="27" fill="#F5F9FF"/>
 ${eye(70)}${eye(130)}
 <circle cx="70" cy="92" r="28" fill="none" stroke="${navy}" stroke-width="4"/><circle cx="130" cy="92" r="28" fill="none" stroke="${navy}" stroke-width="4"/>
 <path d="M97 88Q100 85 103 88" fill="none" stroke="${navy}" stroke-width="4" stroke-linecap="round"/>
-<path d="M100 106L91 116Q100 128 109 116Z" fill="${C.amber}"/>
+<path d="M100 106L91 116Q100 128 109 116Z" fill="#FBBF24"/>
 ${feet}${extra}
 </g></g>`;
 }
