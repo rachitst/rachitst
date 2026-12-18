@@ -7,8 +7,8 @@ export const C = {
   bg0: '#070D1F',
   bg1: '#0A1633',
   bg2: '#0E2459',
-  panel: '#0D1C42',
-  line: '#1E3A7D',
+  panel: '#0B1A3C',
+  line: '#1C3470',
   blue: '#3B82F6',
   electric: '#2F7BFF',
   sky: '#7CB7FF',
@@ -68,36 +68,14 @@ export function chips(x, y, labels, maxW, o = {}) {
       cx = x;
       cy += h + gap;
     }
-    out += `<rect x="${cx}" y="${cy}" width="${w}" height="${h}" rx="${h / 2}" fill="${C.electric}" fill-opacity="0.14" stroke="${C.blue}" stroke-opacity="0.55"/>`;
+    out += `<rect x="${cx}" y="${cy}" width="${w}" height="${h}" rx="${h / 2}" fill="#17306A"/>`;
     out += text(cx + w / 2, cy + h / 2 + size * 0.36, label, { size, font: MONO, fill: C.ice, anchor: 'middle' });
     cx += w + gap;
   }
   return { svg: out, h: cy - y + h };
 }
 
-const DEFS = `
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="${C.bg0}"/><stop offset="0.55" stop-color="${C.bg1}"/><stop offset="1" stop-color="${C.bg2}"/>
-</linearGradient>
-<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="${C.electric}"/><stop offset="1" stop-color="${C.sky}"/>
-</linearGradient>
-<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="${C.electric}"/><stop offset="1" stop-color="${C.electric}" stop-opacity="0"/>
-</linearGradient>
-<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-  <stop offset="0" stop-color="${C.electric}" stop-opacity="0.42"/><stop offset="1" stop-color="${C.electric}" stop-opacity="0"/>
-</radialGradient>
-<linearGradient id="owlBody" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1D4ED8"/>
-</linearGradient>
-<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-  <path d="M28 0H0V28" fill="none" stroke="${C.sky}" stroke-opacity="0.07"/>
-</pattern>
-<linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="#fff" stop-opacity="0.15"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
-</linearGradient>
-<mask id="gridMask"><rect width="100%" height="100%" fill="url(#gridFade)"/></mask>`;
+const DEFS = ``;
 
 const STYLE = `
 .blink{animation:blink 5.2s infinite;transform-box:fill-box;transform-origin:center}
@@ -111,11 +89,8 @@ const STYLE = `
 @media (prefers-reduced-motion:reduce){.blink,.bob,.zz,.flick{animation:none}}`;
 
 export function svg(w, h, body, o = {}) {
-  const { title = '', grid = false, radius = 16, bare = false } = o;
-  const bg = bare
-    ? ''
-    : `<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="${radius}" fill="url(#bg)" stroke="${C.line}"/>` +
-      (grid ? `<rect width="${w}" height="${h}" rx="${radius}" fill="url(#grid)" mask="url(#gridMask)"/>` : '');
+  const { title = '', radius = 16, bare = false } = o;
+  const bg = bare ? '' : `<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="${radius}" fill="${C.panel}" stroke="${C.line}"/>`;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(title)}">
 <title>${esc(title)}</title>
 <defs>${DEFS}</defs>
@@ -180,25 +155,15 @@ export function owl(state = 'happy', o = {}) {
     extra = `<g transform="translate(176 46)"><g${animate ? ' class="flick"' : ''}>
 <path d="M0-26C9-13 19-9 15 8C13 20-11 20-13 8C-15-2-7-6-7-16C-3-12 0-16 0-26Z" fill="${C.amber}"/>
 <path d="M0-8C4-2 8 0 6 8C5 13-5 13-6 8C-7 3-3 1 0-8Z" fill="#FEF3C7"/></g></g>`;
-  if (state === 'happy')
-    extra = [
-      [172, 44, 9],
-      [24, 60, 6],
-    ]
-      .map(
-        ([sx, sy, r]) =>
-          `<path d="M${sx} ${sy - r}L${sx + r * 0.28} ${sy - r * 0.28}L${sx + r} ${sy}L${sx + r * 0.28} ${sy + r * 0.28}L${sx} ${sy + r}L${sx - r * 0.28} ${sy + r * 0.28}L${sx - r} ${sy}L${sx - r * 0.28} ${sy - r * 0.28}Z" fill="${C.sky}"/>`
-      )
-      .join('');
   const feet =
     state === 'focused'
       ? ''
       : `<rect x="70" y="190" width="24" height="10" rx="5" fill="${C.amber}"/><rect x="106" y="190" width="24" height="10" rx="5" fill="${C.amber}"/>`;
-  return `<g transform="translate(${x} ${y}) scale(${scale})"><g${animate ? ' class="bob"' : ''}>
+  return `<g transform="translate(${x} ${y}) scale(${scale})"><g>
 <path d="M50 62L38 14L86 44Z" fill="#1D4ED8"/><path d="M150 62L162 14L114 44Z" fill="#1D4ED8"/>
 <path d="M50 54L45 30L68 44Z" fill="${C.sky}" opacity="0.55"/><path d="M150 54L155 30L132 44Z" fill="${C.sky}" opacity="0.55"/>
 ${wing('l')}${wing('r')}
-<ellipse cx="100" cy="118" rx="68" ry="76" fill="url(#owlBody)"/>
+<ellipse cx="100" cy="118" rx="68" ry="76" fill="#2F6BEB"/>
 <ellipse cx="100" cy="152" rx="40" ry="40" fill="${C.ice}"/>
 <path d="M86 140l6 6 6-6M102 140l6 6 6-6M94 156l6 6 6-6M78 156l6 6 6-6M110 156l6 6 6-6M86 172l6 6 6-6M102 172l6 6 6-6" fill="none" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="70" cy="92" r="27" fill="#F5F9FF"/><circle cx="130" cy="92" r="27" fill="#F5F9FF"/>

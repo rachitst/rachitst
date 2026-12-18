@@ -73,7 +73,7 @@ for (let i = past.length - 1; i >= 0; i--) {
 const thisYear = String(new Date().getUTCFullYear());
 const state = current >= 7 ? 'blazing' : current >= 3 ? 'happy' : current >= 1 ? 'focused' : 'sleeping';
 const fmt = (n) => n.toLocaleString('en-US');
-const stamp = `updated ${today} · public contribution data from the GitHub API`;
+const stamp = `Updated ${today}`;
 
 /* streak card with the owl */
 {
@@ -89,23 +89,20 @@ const stamp = `updated ${today} · public contribution data from the GitHub API`
     [fmt(total), `contributions since ${years[0]}`],
   ];
   const body = `
-<circle cx="130" cy="120" r="150" fill="url(#glow)"/>
 ${owl(state, { x: 42, y: 14, scale: 0.9 })}
-${text(270, 50, `OWL STATUS  /  ${state.toUpperCase()}`, { size: 11.5, font: MONO, fill: C.amber, spacing: 2 })}
-${text(270, 82, say, { size: 19, weight: 700 })}
+${text(270, 70, say, { size: 19, weight: 700 })}
 ${cols
   .map(
-    ([big, label], i) => `<rect x="${270 + i * 180 + 0.5}" y="104.5" width="163" height="86" rx="12" fill="${C.bg0}" fill-opacity="0.55" stroke="${C.line}"/>
+    ([big, label], i) => `<rect x="${270 + i * 180 + 0.5}" y="104.5" width="163" height="86" rx="12" fill="${C.bg0}" stroke="${C.line}"/>
 ${text(270 + i * 180 + 18, 146, big, { size: 32, weight: 800, fill: i === 0 ? C.sky : C.text })}
 ${text(270 + i * 180 + 18, 170, label, { size: 11.5, fill: C.mute })}`
   )
   .join('')}
-${text(270, 218, stamp, { size: 10.5, font: MONO, fill: '#7F96C4' })}`;
+${text(270, 218, stamp, { size: 11.5, fill: '#7F96C4' })}`;
   save(
     OUT + 'streak.svg',
     svg(W, 240, body, {
       title: `Contribution streak: ${current} days current, ${longest} days longest, ${total} total contributions. Owl is ${state}.`,
-      grid: true,
     })
   );
 }
@@ -125,7 +122,7 @@ ${text(270, 218, stamp, { size: 10.5, font: MONO, fill: '#7F96C4' })}`;
   const peak = last.reduce((a, d, i) => (d.contributionCount > last[a].contributionCount ? i : a), 0);
   const label = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
   let body = `${text(32, 40, 'Contribution activity', { size: 17, weight: 700 })}
-${text(W - 32, 40, `${fmt(sum)} contributions in the last 30 days`, { size: 12, font: MONO, fill: C.sky, anchor: 'end' })}`;
+${text(W - 32, 40, `${fmt(sum)} contributions in the last 30 days`, { size: 13, fill: C.sky, anchor: 'end' })}`;
   for (const t of ticks) {
     const y = y0 - ((y0 - y1) * t) / max;
     body += `<rect x="${x0}" y="${y}" width="${x1 - x0}" height="1" fill="${C.sky}" opacity="${t ? 0.1 : 0.3}"/>
@@ -179,7 +176,7 @@ ${i < rows.length - 1 ? `<rect x="26" y="${y + 10}" width="360" height="1" fill=
     .slice(0, 6);
   const maxPct = top.length ? top[0][1] / all : 1;
   let body = `${text(26, 40, 'Top languages', { size: 17, weight: 700 })}
-${text(386, 40, 'code size, public repos', { size: 10.5, font: MONO, fill: C.mute, anchor: 'end' })}`;
+${text(386, 40, 'code size, public repos', { size: 12, fill: C.mute, anchor: 'end' })}`;
   top.forEach(([name, size], i) => {
     const y = 68 + i * 29;
     const pct = size / all;

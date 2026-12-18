@@ -1,28 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="220" height="240" viewBox="0 0 220 240" role="img" aria-label="Owl mascot, happy">
 <title>Owl mascot, happy</title>
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="#070D1F"/><stop offset="0.55" stop-color="#0A1633"/><stop offset="1" stop-color="#0E2459"/>
-</linearGradient>
-<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="#2F7BFF"/><stop offset="1" stop-color="#7CB7FF"/>
-</linearGradient>
-<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="#2F7BFF"/><stop offset="1" stop-color="#2F7BFF" stop-opacity="0"/>
-</linearGradient>
-<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-  <stop offset="0" stop-color="#2F7BFF" stop-opacity="0.42"/><stop offset="1" stop-color="#2F7BFF" stop-opacity="0"/>
-</radialGradient>
-<linearGradient id="owlBody" x1="0" y1="0" x2="0" y2="1">
-  <stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#1D4ED8"/>
-</linearGradient>
-<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-  <path d="M28 0H0V28" fill="none" stroke="#7CB7FF" stroke-opacity="0.07"/>
-</pattern>
-<linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
-  <stop offset="0" stop-color="#fff" stop-opacity="0.15"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
-</linearGradient>
-<mask id="gridMask"><rect width="100%" height="100%" fill="url(#gridFade)"/></mask></defs>
+<defs></defs>
 <style>
 .blink{animation:blink 5.2s infinite;transform-box:fill-box;transform-origin:center}
 .bob{animation:bob 4.5s ease-in-out infinite}
@@ -34,11 +12,11 @@
 @keyframes flick{0%,100%{transform:scale(1)}50%{transform:scale(1.08,1.16)}}
 @media (prefers-reduced-motion:reduce){.blink,.bob,.zz,.flick{animation:none}}</style>
 
-<g transform="translate(10 6) scale(1)"><g class="bob">
+<g transform="translate(10 6) scale(1)"><g>
 <path d="M50 62L38 14L86 44Z" fill="#1D4ED8"/><path d="M150 62L162 14L114 44Z" fill="#1D4ED8"/>
 <path d="M50 54L45 30L68 44Z" fill="#7CB7FF" opacity="0.55"/><path d="M150 54L155 30L132 44Z" fill="#7CB7FF" opacity="0.55"/>
 <path d="M34 108C16 128 20 168 44 182C40 156 42 132 52 110Z" fill="#1E40AF" transform="rotate(28 44 112)"/><path d="M34 108C16 128 20 168 44 182C40 156 42 132 52 110Z" fill="#1E40AF" transform="translate(200 0) scale(-1 1) rotate(28 44 112)"/>
-<ellipse cx="100" cy="118" rx="68" ry="76" fill="url(#owlBody)"/>
+<ellipse cx="100" cy="118" rx="68" ry="76" fill="#2F6BEB"/>
 <ellipse cx="100" cy="152" rx="40" ry="40" fill="#DCEAFF"/>
 <path d="M86 140l6 6 6-6M102 140l6 6 6-6M94 156l6 6 6-6M78 156l6 6 6-6M110 156l6 6 6-6M86 172l6 6 6-6M102 172l6 6 6-6" fill="none" stroke="#93C5FD" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="70" cy="92" r="27" fill="#F5F9FF"/><circle cx="130" cy="92" r="27" fill="#F5F9FF"/>
@@ -46,6 +24,6 @@
 <circle cx="70" cy="92" r="28" fill="none" stroke="#0A1633" stroke-width="4"/><circle cx="130" cy="92" r="28" fill="none" stroke="#0A1633" stroke-width="4"/>
 <path d="M97 88Q100 85 103 88" fill="none" stroke="#0A1633" stroke-width="4" stroke-linecap="round"/>
 <path d="M100 106L91 116Q100 128 109 116Z" fill="#FBBF24"/>
-<rect x="70" y="190" width="24" height="10" rx="5" fill="#FBBF24"/><rect x="106" y="190" width="24" height="10" rx="5" fill="#FBBF24"/><path d="M172 35L174.52 41.48L181 44L174.52 46.52L172 53L169.48 46.52L163 44L169.48 41.48Z" fill="#7CB7FF"/><path d="M24 54L25.68 58.32L30 60L25.68 61.68L24 66L22.32 61.68L18 60L22.32 58.32Z" fill="#7CB7FF"/>
+<rect x="70" y="190" width="24" height="10" rx="5" fill="#FBBF24"/><rect x="106" y="190" width="24" height="10" rx="5" fill="#FBBF24"/>
 </g></g>
 </svg>

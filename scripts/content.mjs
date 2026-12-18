@@ -1,7 +1,7 @@
 // All profile copy lives here. Edit, then run: node scripts/build-static.mjs
 export const profile = {
   name: 'Rachit Chheda',
-  eyebrow: 'COMPUTER ENGINEERING  /  MUMBAI, INDIA',
+  eyebrow: 'Computer Engineering · Mumbai, India',
   role: 'Software Engineer  ·  Full-Stack Developer',
   tagline:
     'I build production-grade web platforms, from fintech ledgers and fraud engines to AI-powered developer tools.',
@@ -50,7 +50,7 @@ export const timeline = [
   {
     when: '2025',
     title: 'Six hackathon podiums',
-    tag: 'NATIONAL WIN',
+    tag: 'National win',
     body: 'Winner at the national-level TechHorizon 2025 with HopeBridge, domain wins at Technova and SE Hack, plus three runner-up finishes.',
   },
   {
@@ -70,45 +70,45 @@ export const projects = [
   {
     slug: 'finora',
     flagship: true,
-    kicker: 'FLAGSHIP  /  FINTECH',
+    kicker: 'Flagship project · Fintech',
     name: 'Finora',
     sub: 'PBIP: Personal Banking Intelligence Platform',
     body: 'A simulated retail bank engineered like a regulated product: a double-entry ledger with idempotent payments, a hybrid fraud engine (explainable rules, LightGBM and Isolation Forest), an MFA-protected staff console and an AI assistant. Synthetic data only.',
     stack: ['FastAPI', 'React', 'TypeScript', 'PostgreSQL', 'LightGBM', 'Docker', 'Oracle Cloud'],
-    cta: 'Open the live demo  ->  pbip.duckdns.org',
+    cta: 'Live demo: pbip.duckdns.org',
   },
   {
     slug: 'hopebridge',
     win: true,
-    kicker: 'NATIONAL-LEVEL WINNER  /  TECHHORIZON 2025',
+    kicker: 'National-level winner · TechHorizon 2025',
     name: 'HopeBridge',
     body: 'Goods-based donations with zero direct fund transfers. Born as HopeBridge in a hackathon, rebuilt as KindHearts with a multi-agent LLM system, geospatial matching and LLM observability.',
     stack: ['MERN', 'TypeScript', 'Multi-agent LLM', 'Opik'],
-    cta: 'Live as KindHearts  ->',
+    cta: 'Live as KindHearts',
   },
   {
     slug: 'spectraguard',
-    kicker: 'AI CODE SECURITY AUDITOR',
+    kicker: 'AI code security auditor',
     name: 'SpectraGuard',
     body: 'Connects to GitHub and runs four-layer security scans: secrets and pattern analysis, OSV dependency checks, AI code review and commit health, with scored PDF reports.',
     stack: ['React', 'Node.js', 'Express', 'PostgreSQL'],
-    cta: 'Open the live demo  ->',
+    cta: 'View the live demo',
   },
   {
     slug: 'examshield',
-    kicker: 'LOCAL-FIRST EXAM PLATFORM',
+    kicker: 'Local-first exam platform',
     name: 'ExamShield',
     body: 'Keeps exams fair on bad networks: server-authoritative timing, local-first answer persistence, session recovery, face verification and full audit logging.',
     stack: ['React', 'TypeScript', 'Supabase', 'IndexedDB'],
-    cta: 'Open the live demo  ->',
+    cta: 'View the live demo',
   },
   {
     slug: 'finsync',
-    kicker: 'M&A DEAL SCREENING',
+    kicker: 'M&A deal screening',
     name: 'FinSync',
     body: 'Scores potential mergers between public companies with a Financial Synergy Score and an HHI-based Regulatory Risk Score, on cached, rate-limited market data.',
     stack: ['React', 'FastAPI', 'Python', 'PostgreSQL'],
-    cta: 'Open the live demo  ->',
+    cta: 'View the live demo',
   },
 ];
 
@@ -130,10 +130,10 @@ export const links = [
 
 // rank: 1 = winner (trophy), 2 and 3 = runner-up places
 export const hackathons = [
-  { slug: 'techhorizon', rank: 1, event: 'TechHorizon 2025', result: 'WINNER / NATIONAL LEVEL', built: 'HopeBridge, donation platform' },
-  { slug: 'technova', rank: 1, event: 'Technova', result: 'DOMAIN WINNER', built: 'WealthWise, AI finance advisor' },
-  { slug: 'sehack', rank: 1, event: 'SE Hack, SPIT', result: 'DOMAIN WINNER / WEB DEV', built: 'Doraemon, live inventory system' },
-  { slug: 'err404', rank: 2, event: 'Err 404 6.0', result: '1ST RUNNER-UP', built: 'HealthMate, medical chatbot' },
-  { slug: 'odyssey', rank: 3, event: 'Frontend Odyssey', result: '2ND RUNNER-UP', built: 'CodeCore, gamified DSA learning' },
-  { slug: 'codefolio', rank: 3, event: 'CodeFolio, SPIT', result: '2ND RUNNER-UP', built: 'Developer portfolio showcase' },
+  { slug: 'techhorizon', rank: 1, event: 'TechHorizon 2025', result: 'Winner · National level', built: 'HopeBridge, donation platform' },
+  { slug: 'technova', rank: 1, event: 'Technova', result: 'Domain winner', built: 'WealthWise, AI finance advisor' },
+  { slug: 'sehack', rank: 1, event: 'SE Hack, SPIT', result: 'Domain winner · Web dev', built: 'Doraemon, live inventory system' },
+  { slug: 'err404', rank: 2, event: 'Err 404 6.0', result: '1st runner-up', built: 'HealthMate, medical chatbot' },
+  { slug: 'odyssey', rank: 3, event: 'Frontend Odyssey', result: '2nd runner-up', built: 'CodeCore, gamified DSA learning' },
+  { slug: 'codefolio', rank: 3, event: 'CodeFolio, SPIT', result: '2nd runner-up', built: 'Developer portfolio showcase' },
 ];
