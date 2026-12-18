@@ -10,9 +10,9 @@
   <a href="mailto:rachitchheda16@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email" /></a>
 </p>
 
-I'm a Computer Engineering student at SPIT Mumbai who likes taking an idea all the way to a deployed product. Lately that has meant [Finora](https://pbip.duckdns.org), a simulated retail bank with a real fraud engine behind every payment, and a summer on the technology side of Barclays in Pune, which ended with an invitation to return through the 2027 Technology Developer Graduate Programme.
+<img src="assets/about.svg" width="100%" alt="Computer Engineering graduate who likes taking an idea all the way to a deployed product. Lately that has meant Finora, a simulated retail bank with a real fraud engine behind every payment, and a summer on the technology side of Barclays in Pune." />
 
-<img src="assets/glance.svg" width="100%" alt="At a glance: 9.3 CGPA in B.E. Computer Engineering at SPIT Mumbai. 96.33% in the Diploma in Computer Engineering at Government Polytechnic Mumbai. Six hackathon podiums including a national-level win. Pre-placement offer invitation for the Barclays 2027 Technology Developer Graduate Programme." />
+<img src="assets/glance.svg" width="100%" alt="At a glance: 9.3 CGPA in B.E. Computer Engineering at SPIT Mumbai. 96.33% in the Diploma in Computer Engineering at Government Polytechnic Mumbai. Six hackathon podiums including a national-level win. Technology Intern at Barclays in Pune, summer 2026." />
 
 <img src="assets/quote.svg" width="100%" alt="Hackathons taught me to ship in 24 hours. Production taught me why the 25th hour matters." />
 
@@ -20,7 +20,7 @@ I'm a Computer Engineering student at SPIT Mumbai who likes taking an idea all t
 
 <img src="assets/section-journey.svg" width="100%" alt="Journey" />
 
-<img src="assets/timeline.svg" width="100%" alt="Timeline. 2021 to 2024: Diploma in Computer Engineering at Government Polytechnic Mumbai, 96.33%. 2023 to 2025: internships at Pineapple Design, Brave AI Labs and KnitKnot Technologies. August 2024: joined SPIT Mumbai for B.E. Computer Engineering, CGPA 9.3. 2025: six hackathon podiums including the national-level TechHorizon 2025 win. 2025 to 2026: shipped SpectraGuard, FinSync, KindHearts, ExamShield and Finora. June to August 2026: Technology Intern at Barclays. 2027: pre-placement offer invitation for the Barclays Technology Developer Graduate Programme." />
+<img src="assets/timeline.svg" width="100%" alt="Timeline. 2021 to 2024: Diploma in Computer Engineering at Government Polytechnic Mumbai, 96.33%. 2023 to 2025: internships at Pineapple Design, Brave AI Labs and KnitKnot Technologies. August 2024: joined SPIT Mumbai for B.E. Computer Engineering, CGPA 9.3. 2025: six hackathon podiums including the national-level TechHorizon 2025 win. 2025 to 2026: shipped SpectraGuard, FinSync, KindHearts, ExamShield and Finora. June to August 2026: Technology Intern at Barclays." />
 
 <br />
 
@@ -60,14 +60,14 @@ I'm a Computer Engineering student at SPIT Mumbai who likes taking an idea all t
 
 <img src="assets/section-hackathons.svg" width="100%" alt="Hackathons" />
 
-| Hackathon | Result | What we built |
-|---|---|---|
-| **TechHorizon 2025** (national level) | **Winner** | HopeBridge, a transparent donor, NGO and supplier platform. [Live as KindHearts](https://kind-hearts-rachit.vercel.app/) |
-| **Technova** | **Domain Winner** | WealthWise, an AI-powered financial advisor. [Live demo](https://wealth-wise-leo.vercel.app/) |
-| **SE Hack, SPIT** | **Domain Winner**, Web Dev | Doraemon, real-time inventory management on MERN and Socket.IO. [Repository](https://github.com/rachitst/se-hack-t26) |
-| **Err 404 6.0** | 1st Runner-Up | HealthMate, a BioGPT-powered medical chatbot. [Live demo](https://healthmate-rachit.vercel.app/) |
-| **Frontend Odyssey** | 2nd Runner-Up | CodeCore, gamified DSA learning integrated with LeetCode. [Live demo](https://code-core.netlify.app/) |
-| **CodeFolio, SPIT** | 2nd Runner-Up | A developer portfolio showcase. [Live](https://rachit-chheda.netlify.app/) |
+<p align="center">
+  <a href="https://kind-hearts-rachit.vercel.app/"><img src="assets/hack-techhorizon.svg" width="32.6%" alt="TechHorizon 2025, national level: Winner. HopeBridge, a transparent donation platform." /></a>
+  <a href="https://wealth-wise-leo.vercel.app/"><img src="assets/hack-technova.svg" width="32.6%" alt="Technova: Domain Winner. WealthWise, an AI finance advisor." /></a>
+  <a href="https://github.com/rachitst/se-hack-t26"><img src="assets/hack-sehack.svg" width="32.6%" alt="SE Hack, SPIT: Domain Winner, Web Dev. Doraemon, a live inventory system." /></a>
+  <a href="https://healthmate-rachit.vercel.app/"><img src="assets/hack-err404.svg" width="32.6%" alt="Err 404 6.0: 1st Runner-Up. HealthMate, a medical chatbot." /></a>
+  <a href="https://code-core.netlify.app/"><img src="assets/hack-odyssey.svg" width="32.6%" alt="Frontend Odyssey: 2nd Runner-Up. CodeCore, gamified DSA learning." /></a>
+  <a href="https://rachit-chheda.netlify.app/"><img src="assets/hack-codefolio.svg" width="32.6%" alt="CodeFolio, SPIT: 2nd Runner-Up. Developer portfolio showcase." /></a>
+</p>
 
 <br />
 
@@ -90,22 +90,9 @@ I'm a Computer Engineering student at SPIT Mumbai who likes taking an idea all t
 
 <img src="assets/stats/activity.svg" width="100%" alt="Daily contributions for rachitst over the last 30 days" />
 
-<sub>These cards are drawn from the GitHub API by a small <a href=".github/workflows/profile-stats.yml">workflow</a> in this repository and refreshed twice a day. The owl sits beside my contribution data; the official calendar lives on <a href="https://github.com/rachitst?tab=overview">my profile overview</a>.</sub>
-
-<details>
-<summary>Meet the owl</summary>
-<br />
-<img src="assets/owl-moods.svg" width="100%" alt="The owl mascot has four moods that follow the contribution streak: resting with no active streak, heads down at one to two days, on a roll at three to six days, and blazing at seven days or more." />
-</details>
-
-<details>
-<summary>Streak from an independent service</summary>
-<br />
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rachitst&background=0A1633&border=1E3A7D&stroke=1E3A7D&ring=3B82F6&fire=FBBF24&currStreakNum=EDF3FF&sideNums=EDF3FF&currStreakLabel=7CB7FF&sideLabels=9DB0D6&dates=9DB0D6" alt="GitHub streak for rachitst from streak-stats.demolab.com" />
+  <img src="https://streak-stats.demolab.com/?user=rachitst&background=0A1633&border=1E3A7D&stroke=1E3A7D&ring=3B82F6&fire=FBBF24&currStreakNum=EDF3FF&sideNums=EDF3FF&currStreakLabel=7CB7FF&sideLabels=9DB0D6&dates=9DB0D6&border_radius=16" alt="GitHub streak for rachitst" />
 </p>
-<sub>Served by <a href="https://github.com/DenverCoder1/github-readme-streak-stats">github-readme-streak-stats</a>. It can count days slightly differently, and if it is offline the cards above still work.</sub>
-</details>
 
 <br />
 

@@ -5,23 +5,25 @@ export const profile = {
   role: 'Software Engineer  ·  Full-Stack Developer',
   tagline:
     'I build production-grade web platforms, from fintech ledgers and fraud engines to AI-powered developer tools.',
+  about:
+    'Computer Engineering graduate who likes taking an idea all the way to a deployed product. Lately that has meant Finora, a simulated retail bank with a real fraud engine behind every payment, and a summer on the technology side of Barclays in Pune.',
   chips: ["SPIT '27 · CGPA 9.3", "Barclays Tech Intern '26", '6x hackathon podiums'],
 };
 
 export const sections = [
-  ['journey', 'Journey', 'diploma -> SPIT -> Barclays'],
-  ['projects', 'Featured projects', 'live demos first'],
-  ['hackathons', 'Hackathons', '6 podiums, 1 national win'],
-  ['skills', 'Toolbox', 'used in shipped work'],
-  ['activity', 'GitHub activity', 'live from the GitHub API'],
-  ['connect', 'Connect', 'open to conversations'],
+  ['journey', 'Journey', 'From a diploma classroom to Barclays'],
+  ['projects', 'Featured projects', 'Every card opens a live product'],
+  ['hackathons', 'Hackathons', 'Six podiums, one national win'],
+  ['skills', 'Toolbox', 'Everything here has shipped'],
+  ['activity', 'GitHub activity', 'Fresh from the GitHub API'],
+  ['connect', 'Connect', 'Always up for a good conversation'],
 ];
 
 export const glance = [
   ['9.3', 'CGPA, B.E. Computer Engineering at SPIT Mumbai'],
   ['96.33%', 'Diploma in Computer Engineering, GP Mumbai'],
   ['6x', 'Hackathon podiums, including a national-level win'],
-  ['PPO', 'Barclays 2027 Technology Developer Graduate Programme'],
+  ['Barclays', 'Technology Intern in Pune, summer 2026'],
 ];
 
 export const quote = {
@@ -59,14 +61,8 @@ export const timeline = [
   {
     when: 'Jun - Aug 2026',
     title: 'Technology Intern, Barclays',
-    body: 'Enterprise software engineering in Pune with Angular, Node.js, Docker and OpenShift.',
-  },
-  {
-    when: '2027',
-    title: 'Barclays Graduate Programme',
-    tag: 'PPO',
     hot: true,
-    body: 'Received a pre-placement offer invitation for the 2027 Technology Developer Graduate Programme.',
+    body: 'Enterprise software engineering in Pune with Angular, Node.js, Docker and OpenShift.',
   },
 ];
 
@@ -130,4 +126,14 @@ export const links = [
   ['linkedin', 'LinkedIn', 'in/rachit-chheda'],
   ['github', 'GitHub', '@rachitst'],
   ['email', 'Email', 'rachitchheda16@gmail.com'],
+];
+
+// rank: 1 = winner (trophy), 2 and 3 = runner-up places
+export const hackathons = [
+  { slug: 'techhorizon', rank: 1, event: 'TechHorizon 2025', result: 'WINNER / NATIONAL LEVEL', built: 'HopeBridge, donation platform' },
+  { slug: 'technova', rank: 1, event: 'Technova', result: 'DOMAIN WINNER', built: 'WealthWise, AI finance advisor' },
+  { slug: 'sehack', rank: 1, event: 'SE Hack, SPIT', result: 'DOMAIN WINNER / WEB DEV', built: 'Doraemon, live inventory system' },
+  { slug: 'err404', rank: 2, event: 'Err 404 6.0', result: '1ST RUNNER-UP', built: 'HealthMate, medical chatbot' },
+  { slug: 'odyssey', rank: 3, event: 'Frontend Odyssey', result: '2ND RUNNER-UP', built: 'CodeCore, gamified DSA learning' },
+  { slug: 'codefolio', rank: 3, event: 'CodeFolio, SPIT', result: '2ND RUNNER-UP', built: 'Developer portfolio showcase' },
 ];

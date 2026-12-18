@@ -1,7 +1,7 @@
 // Builds the hand-designed (non-live) graphics from scripts/content.mjs.
 // Run: node scripts/build-static.mjs
 import { C, MONO, SANS, chips, owl, OWL_STATES, para, save, svg, text } from './lib.mjs';
-import { glance, profile, projects, quote, sections, skills, timeline, links } from './content.mjs';
+import { hackathons, glance, profile, projects, quote, sections, skills, timeline, links } from './content.mjs';
 
 const W = 840;
 const OUT = new URL('../assets/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
@@ -29,10 +29,37 @@ sections.forEach(([slug, label, hint], i) => {
 <rect x="0" y="14" width="4" height="28" rx="2" fill="url(#accent)"/>
 ${text(20, 35, n, { size: 14, font: MONO, fill: C.electric, weight: 700 })}
 ${text(50, 37, label, { size: 23, weight: 700, fill: C.electric })}
-${text(W - 2, 35, hint, { size: 12, font: MONO, fill: '#6F8FCB', anchor: 'end' })}
+<circle cx="${W - 6}" cy="30" r="3" fill="${C.electric}"/>
+${text(W - 18, 35, hint, { size: 13.5, fill: '#6F8FCB', anchor: 'end' }).replace('<text ', '<text font-style="italic" ')}
 <rect x="0" y="54" width="${W}" height="2" rx="1" fill="url(#fade)"/>`;
   save(OUT + `section-${slug}.svg`, svg(W, 60, body, { title: label, bare: true }));
 });
+
+/* about */
+{
+  const p = para(40, 74, profile.about, 96, { size: 16, lh: 26, fill: C.text });
+  const body = `
+<circle cx="760" cy="40" r="150" fill="url(#glow)"/>
+<rect x="40" y="30" width="26" height="3" rx="1.5" fill="url(#accent)"/>
+${text(76, 36, 'ABOUT', { size: 11.5, font: MONO, fill: C.sky, spacing: 2.5 })}
+${p.svg}`;
+  save(OUT + 'about.svg', svg(W, 74 + p.h + 12, body, { title: profile.about, grid: true }));
+}
+
+/* hackathon cards */
+for (const h of hackathons) {
+  const gold = h.rank === 1;
+  const col = gold ? C.amber : C.sky;
+  const badge = gold
+    ? `<path d="M-9 -11H9V-3A9 9 0 0 1 -9 -3Z" fill="${col}"/><path d="M-9 -8H-14A5 5 0 0 0 -9 -1M9 -8H14A5 5 0 0 1 9 -1" fill="none" stroke="${col}" stroke-width="2.2"/><rect x="-2" y="5" width="4" height="5" fill="${col}"/><rect x="-7" y="10" width="14" height="3.5" rx="1.5" fill="${col}"/>`
+    : `<text x="0" y="7" text-anchor="middle" font-family="${SANS}" font-size="20" font-weight="800" fill="${col}">${h.rank}</text>`;
+  const body = `
+<g transform="translate(40 49)"><circle r="23" fill="${col}" fill-opacity="0.12" stroke="${col}" stroke-opacity="0.6" stroke-width="1.5"/>${badge}</g>
+${text(78, 34, h.result, { size: 9.5, font: MONO, fill: col, spacing: 1 })}
+${text(78, 56, h.event, { size: 16, weight: 700 })}
+${text(78, 76, h.built, { size: 11.5, fill: C.mute })}`;
+  save(OUT + `hack-${h.slug}.svg`, svg(274, 98, body, { title: `${h.event}: ${h.result.toLowerCase()}. ${h.built}`, radius: 14 }));
+}
 
 /* at a glance */
 {
@@ -194,8 +221,7 @@ ${text(18, 41, sub, { size: 10.5, font: MONO, fill: C.mute })}
 {
   const body = `
 ${owl('sleeping', { x: 30, y: 10, scale: 0.42 })}
-${text(140, 52, 'Thanks for stopping by.', { size: 19, weight: 700 })}
-${text(140, 76, 'The owl keeps watch while the next build ships.', { size: 13.5, fill: C.mute })}
+${text(140, 65, 'Thanks for stopping by.', { size: 20, weight: 700 })}
 ${text(W - 32, 64, 'rachitst', { size: 13, font: MONO, fill: C.sky, anchor: 'end' })}`;
   save(OUT + 'footer.svg', svg(W, 116, body, { title: 'Thanks for stopping by', grid: true }));
 }
