@@ -1,7 +1,7 @@
 // Builds the hand-designed (non-live) graphics from scripts/content.mjs.
 // Run: node scripts/build-static.mjs
 import { C, MONO, SANS, chips, owl, OWL_STATES, para, save, svg, text } from './lib.mjs';
-import { hackathons, glance, profile, projects, quote, sections, skills, timeline, links } from './content.mjs';
+import { gigs, glance, hackathons, links, openSource, profile, projects, quote, sections, skills, timeline } from './content.mjs';
 
 const W = 840;
 const OUT = new URL('../assets/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
@@ -16,7 +16,7 @@ ${para(48, 200, profile.tagline, 62, { size: 15, lh: 22 }).svg}
 ${chips(48, 246, profile.chips, 560, { size: 12 }).svg}
 <rect x="590" y="262" width="200" height="8" rx="4" fill="#3D444D"/>
 ${owl("happy", { x: 586, y: 56, scale: 1.04 })}`;
-  save(OUT + "banner.svg", svg(W, 310, body, { title: `${profile.name}: ${profile.role}`, radius: 20 }));
+  save(OUT + "banner.svg", svg(W, 328, body, { title: `${profile.name}: ${profile.role}`, radius: 20 }));
 }
 
 /* section headers */
@@ -127,7 +127,7 @@ ${text(254, 131 + i * 32, verdict, { size: 10.5, font: MONO, fill: C.ice, anchor
 </g>`;
 }
 
-projects.forEach((p, idx) => {
+[...projects, ...openSource].forEach((p) => {
   if (p.flagship) {
     const d = para(40, 148, p.body, 64, { size: 14.5, lh: 22 });
     const cy = 148 + d.h + 2;
@@ -153,8 +153,19 @@ ${text(25, 74, p.name, { size: 24, weight: 800 })}
 ${d.svg}${ch.svg}
 <circle cx="30" cy="257.5" r="3.5" fill="${C.green}"/>
 ${text(41, 262, p.cta, { size: 12.5, fill: C.green, weight: 600 })}`;
-  save(OUT + `project-${p.slug}.svg`, svg(w, 284, body, { title: `${p.name}: ${p.body}` }));
+  save(OUT + `${p.slug.startsWith('oss-') ? '' : 'project-'}${p.slug}.svg`, svg(w, 284, body, { title: `${p.name}: ${p.body}` }));
 });
+
+/* freelance cards */
+for (const g of gigs) {
+  const body = `
+${text(25, 42, g.name, { size: 18, weight: 700 })}
+${text(26, 66, g.body, { size: 12.5, fill: C.mute })}
+<circle cx="30" cy="91.5" r="3.5" fill="${C.green}"/>
+${text(41, 96, g.price, { size: 12.5, fill: C.green, weight: 600 })}
+${text(386, 96, 'View on Fiverr', { size: 12.5, fill: C.blue, weight: 600, anchor: 'end' })}`;
+  save(OUT + `gig-${g.slug}.svg`, svg(412, 116, body, { title: `${g.name}. ${g.body} ${g.price}.`, radius: 14 }));
+}
 
 /* skills */
 {

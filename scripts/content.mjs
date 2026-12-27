@@ -6,21 +6,23 @@ export const profile = {
   tagline:
     'I build production-grade web platforms, from fintech ledgers and fraud engines to AI-powered developer tools.',
   about:
-    'Computer Engineering graduate who likes taking an idea all the way to a deployed product. Lately that has meant Finora, a simulated retail bank with a real fraud engine behind every payment, and a summer on the technology side of Barclays in Pune.',
-  chips: ["SPIT '27 · CGPA 9.3", "Barclays Tech Intern '26", '6x hackathon podiums'],
+    'Final-year Computer Engineering student at SPIT Mumbai who likes taking an idea all the way to a deployed product. Lately that has meant Finora, a simulated retail bank with a real fraud engine behind every payment, merged pull requests in PhoneBox, and internships at Barclays and Vyazen.',
+  chips: ["SPIT '27 · CGPA 9.1", "Barclays Tech Intern '26", '6x hackathon podiums', 'Open source contributor'],
 };
 
 export const sections = [
-  ['journey', 'Journey', 'From a diploma classroom to Barclays'],
+  ['journey', 'Journey', 'From a diploma classroom to Barclays and Vyazen'],
   ['projects', 'Featured projects', 'Every card opens a live product'],
+  ['opensource', 'Open source', 'Code that lives in other people\'s projects'],
   ['hackathons', 'Hackathons', 'Six podiums, one national win'],
   ['skills', 'Toolbox', 'Everything here has shipped'],
   ['activity', 'GitHub activity', 'Fresh from the GitHub API'],
+  ['freelance', 'Freelance', 'Available for web projects on Fiverr'],
   ['connect', 'Connect', 'Always up for a good conversation'],
 ];
 
 export const glance = [
-  ['9.3', 'CGPA, B.E. Computer Engineering at SPIT Mumbai'],
+  ['9.1', 'CGPA, B.E. Computer Engineering at SPIT Mumbai'],
   ['96.33%', 'Diploma in Computer Engineering, GP Mumbai'],
   ['6x', 'Hackathon podiums, including a national-level win'],
   ['Barclays', 'Technology Intern in Pune, summer 2026'],
@@ -45,7 +47,7 @@ export const timeline = [
   {
     when: 'Aug 2024',
     title: 'Joined SPIT, Mumbai',
-    body: 'B.E. Computer Engineering at Sardar Patel Institute of Technology. Current CGPA 9.3, graduating in 2027.',
+    body: 'B.E. Computer Engineering at Sardar Patel Institute of Technology. Current CGPA 9.1, class of 2027.',
   },
   {
     when: '2025',
@@ -61,8 +63,18 @@ export const timeline = [
   {
     when: 'Jun - Aug 2026',
     title: 'Technology Intern, Barclays',
-    hot: true,
     body: 'Enterprise software engineering in Pune with Angular, Node.js, Docker and OpenShift.',
+  },
+  {
+    when: 'Sep 2026 - now',
+    title: 'Software Engineering Intern, Vyazen',
+    hot: true,
+    body: 'Building a tool that helps AI coding agents understand and work with large codebases.',
+  },
+  {
+    when: 'Dec 2026',
+    title: 'Open source',
+    body: 'Four pull requests merged into PhoneBox, my own Remote Workstation add-on released, and three fixes in review at Oppia.',
   },
 ];
 
@@ -112,6 +124,33 @@ export const projects = [
   },
 ];
 
+// Same card style as the projects.
+export const openSource = [
+  {
+    slug: 'oss-phonebox',
+    kicker: '4 merged pull requests',
+    name: 'PhoneBox',
+    body: 'Open-source app (20k+ stars) that turns an Android phone into a dashboard for your computer. I also built its Remote Workstation add-on: a live Windows desktop on the phone, over a private network.',
+    stack: ['TypeScript', 'Android', 'PowerShell', 'Tailscale'],
+    cta: 'View the add-on',
+  },
+  {
+    slug: 'oss-oppia',
+    kicker: '3 pull requests in review',
+    name: 'Oppia',
+    body: 'Free learning platform by the non-profit Oppia Foundation (7k+ stars). My fixes make a menu keyboard accessible and warn lesson creators about mistakes in the editor.',
+    stack: ['TypeScript', 'Angular', 'Python', 'Accessibility'],
+    cta: 'View my pull requests',
+  },
+];
+
+export const gigs = [
+  { slug: 'web-app', name: 'Full-stack web app', body: 'React and Node.js, from the interface to the database.', price: 'From $50' },
+  { slug: 'ai-chatbot', name: 'AI chatbot or LLM feature', body: 'Added to the website you already have.', price: 'From $40' },
+  { slug: 'deploy', name: 'Deploy your AI-built app', body: 'On your own server, with Docker and HTTPS.', price: 'From $35' },
+  { slug: 'fix-deploy', name: 'Fix deployment errors', body: 'Find what breaks and get the app running online.', price: 'From $25' },
+];
+
 export const skills = [
   ['Languages', ['TypeScript', 'JavaScript', 'Python', 'Java', 'Kotlin', 'SQL']],
   ['Frontend', ['React', 'Next.js', 'Angular', 'Redux', 'Tailwind CSS']],
@@ -122,9 +161,10 @@ export const skills = [
 ];
 
 export const links = [
-  ['portfolio', 'Portfolio', 'rachit-chheda.netlify.app'],
+  ['portfolio', 'Portfolio', 'rachit-chheda.amplify.app'],
   ['linkedin', 'LinkedIn', 'in/rachit-chheda'],
   ['github', 'GitHub', '@rachitst'],
+  ['fiverr', 'Fiverr', 'fiverr.com/rachitst'],
   ['email', 'Email', 'rachitchheda16@gmail.com'],
 ];
 
