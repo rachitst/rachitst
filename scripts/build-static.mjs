@@ -1,7 +1,27 @@
 // Builds the hand-designed (non-live) graphics from scripts/content.mjs.
 // Run: node scripts/build-static.mjs
 import { C, MONO, SANS, chips, owl, OWL_STATES, para, save, svg, text } from './lib.mjs';
-import { gigs, glance, hackathons, links, openSource, profile, projects, quote, sections, skills, timeline } from './content.mjs';
+import { glance, hackathons, links, openSource, profile, projects, quote, sections, skills, timeline } from './content.mjs';
+
+// Current pull request counts for the open source cards.
+const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
+for (const project of openSource) {
+  try {
+    const res = await fetch(`https://api.github.com/search/issues?q=author:rachitst+type:pr+repo:${project.repo}&per_page=100`, {
+      headers: { 'user-agent': 'profile-stats', ...(TOKEN && { authorization: `bearer ${TOKEN}` }) },
+    });
+    if (!res.ok) throw new Error(`GitHub answered ${res.status}`);
+    const { items } = await res.json();
+    const merged = items.filter((pr) => pr.pull_request.merged_at).length;
+    const open = items.filter((pr) => pr.state === 'open').length;
+    const pulls = (n) => (n === 1 ? 'pull request' : 'pull requests');
+    if (merged && open) project.kicker = `${merged} merged, ${open} in review`;
+    else if (merged) project.kicker = `${merged} merged ${pulls(merged)}`;
+    else if (open) project.kicker = `${open} ${pulls(open)} in review`;
+  } catch (error) {
+    console.warn(`${project.repo}: keeping the saved count (${error.message})`);
+  }
+}
 
 const W = 840;
 const OUT = new URL('../assets/', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
@@ -155,17 +175,6 @@ ${d.svg}${ch.svg}
 ${text(41, 262, p.cta, { size: 12.5, fill: C.green, weight: 600 })}`;
   save(OUT + `${p.slug.startsWith('oss-') ? '' : 'project-'}${p.slug}.svg`, svg(w, 284, body, { title: `${p.name}: ${p.body}` }));
 });
-
-/* freelance cards */
-for (const g of gigs) {
-  const body = `
-${text(25, 42, g.name, { size: 18, weight: 700 })}
-${text(26, 66, g.body, { size: 12.5, fill: C.mute })}
-<circle cx="30" cy="91.5" r="3.5" fill="${C.green}"/>
-${text(41, 96, g.price, { size: 12.5, fill: C.green, weight: 600 })}
-${text(386, 96, 'View on Fiverr', { size: 12.5, fill: C.blue, weight: 600, anchor: 'end' })}`;
-  save(OUT + `gig-${g.slug}.svg`, svg(412, 116, body, { title: `${g.name}. ${g.body} ${g.price}.`, radius: 14 }));
-}
 
 /* skills */
 {

@@ -27,6 +27,8 @@ jobs:
           node-version: 22
       - name: Build static graphics
         run: node scripts/build-static.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Build live stats
         run: node scripts/build-stats.mjs "${{ github.repository_owner }}"
         env:

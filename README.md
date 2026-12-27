@@ -62,8 +62,8 @@
 <img src="assets/section-opensource.svg" width="100%" alt="Open source" />
 
 <p align="center">
-  <a href="https://github.com/rachitst/phonebox-remote-workstation"><img src="assets/oss-phonebox.svg" width="49.4%" alt="PhoneBox: four merged pull requests in an open-source app with over 20,000 stars that turns an Android phone into a dashboard for your computer. I also built its Remote Workstation add-on." /></a>
-  <a href="https://github.com/oppia/oppia/pulls?q=is%3Apr+author%3Arachitst"><img src="assets/oss-oppia.svg" width="49.4%" alt="Oppia: three pull requests in review for the free learning platform by the non-profit Oppia Foundation, covering keyboard accessibility and editor warnings." /></a>
+  <a href="https://github.com/rachitst/phonebox-remote-workstation"><img src="assets/oss-phonebox.svg" width="49.4%" alt="PhoneBox: pull requests to an open-source app with over 20,000 stars that turns an Android phone into a dashboard for your computer. I also built its Remote Workstation add-on." /></a>
+  <a href="https://github.com/oppia/oppia/pulls?q=is%3Apr+author%3Arachitst"><img src="assets/oss-oppia.svg" width="49.4%" alt="Oppia: pull requests to the free learning platform by the non-profit Oppia Foundation, covering keyboard accessibility and editor warnings." /></a>
 </p>
 
 <p align="center">
@@ -108,17 +108,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=rachitst&background=161B22&border=30363D&stroke=30363D&ring=58A6FF&fire=E3B341&currStreakNum=F0F6FC&sideNums=F0F6FC&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&border_radius=16" alt="GitHub streak for rachitst" />
-</p>
-
-<br />
-
-<img src="assets/section-freelance.svg" width="100%" alt="Freelance" />
-
-<p align="center">
-  <a href="https://www.fiverr.com/rachitst/build-a-full-stack-web-app-with-react-and-nodejs"><img src="assets/gig-web-app.svg" width="49.4%" alt="Full-stack web app with React and Node.js, from $50" /></a>
-  <a href="https://www.fiverr.com/rachitst/add-an-ai-chatbot-or-llm-feature-to-your-website"><img src="assets/gig-ai-chatbot.svg" width="49.4%" alt="AI chatbot or LLM feature for your website, from $40" /></a>
-  <a href="https://www.fiverr.com/rachitst/deploy-your-ai-built-web-app-to-your-own-server-with-docker-and-https"><img src="assets/gig-deploy.svg" width="49.4%" alt="Deploy your AI-built app to your own server with Docker and HTTPS, from $35" /></a>
-  <a href="https://www.fiverr.com/rachitst/fix-deployment-errors-and-get-your-web-app-running-online"><img src="assets/gig-fix-deploy.svg" width="49.4%" alt="Fix deployment errors and get your web app online, from $25" /></a>
 </p>
 
 <br />

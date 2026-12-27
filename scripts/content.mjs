@@ -17,7 +17,6 @@ export const sections = [
   ['hackathons', 'Hackathons', 'Six podiums, one national win'],
   ['skills', 'Toolbox', 'Everything here has shipped'],
   ['activity', 'GitHub activity', 'Fresh from the GitHub API'],
-  ['freelance', 'Freelance', 'Available for web projects on Fiverr'],
   ['connect', 'Connect', 'Always up for a good conversation'],
 ];
 
@@ -124,10 +123,12 @@ export const projects = [
   },
 ];
 
-// Same card style as the projects.
+// Same card style as the projects. The kicker is the fallback; build-static.mjs
+// replaces it with the current pull request counts from GitHub.
 export const openSource = [
   {
     slug: 'oss-phonebox',
+    repo: 'ersinkoc/phonebox',
     kicker: '4 merged pull requests',
     name: 'PhoneBox',
     body: 'Open-source app (20k+ stars) that turns an Android phone into a dashboard for your computer. I also built its Remote Workstation add-on: a live Windows desktop on the phone, over a private network.',
@@ -136,6 +137,7 @@ export const openSource = [
   },
   {
     slug: 'oss-oppia',
+    repo: 'oppia/oppia',
     kicker: '3 pull requests in review',
     name: 'Oppia',
     body: 'Free learning platform by the non-profit Oppia Foundation (7k+ stars). My fixes make a menu keyboard accessible and warn lesson creators about mistakes in the editor.',
@@ -144,12 +146,6 @@ export const openSource = [
   },
 ];
 
-export const gigs = [
-  { slug: 'web-app', name: 'Full-stack web app', body: 'React and Node.js, from the interface to the database.', price: 'From $50' },
-  { slug: 'ai-chatbot', name: 'AI chatbot or LLM feature', body: 'Added to the website you already have.', price: 'From $40' },
-  { slug: 'deploy', name: 'Deploy your AI-built app', body: 'On your own server, with Docker and HTTPS.', price: 'From $35' },
-  { slug: 'fix-deploy', name: 'Fix deployment errors', body: 'Find what breaks and get the app running online.', price: 'From $25' },
-];
 
 export const skills = [
   ['Languages', ['TypeScript', 'JavaScript', 'Python', 'Java', 'Kotlin', 'SQL']],
