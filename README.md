@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://rachit-chheda.amplify.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/rachit-chheda-a1224124a/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rachitchheda16/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>
   <a href="https://www.fiverr.com/rachitst"><img src="assets/btn-fiverr.svg" height="46" alt="Fiverr" /></a>
   <a href="mailto:rachitchheda16@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email" /></a>
 </p>
@@ -116,7 +116,7 @@
 
 <p align="center">
   <a href="https://rachit-chheda.amplify.app/"><img src="assets/btn-portfolio.svg" height="46" alt="Portfolio: rachit-chheda.amplify.app" /></a>
-  <a href="https://www.linkedin.com/in/rachit-chheda-a1224124a/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn: rachit-chheda" /></a>
+  <a href="https://www.linkedin.com/in/rachitchheda16/"><img src="assets/btn-linkedin.svg" height="46" alt="LinkedIn: rachit-chheda" /></a>
   <a href="https://github.com/rachitst"><img src="assets/btn-github.svg" height="46" alt="GitHub: rachitst" /></a>
   <a href="https://www.fiverr.com/rachitst"><img src="assets/btn-fiverr.svg" height="46" alt="Fiverr: rachitst" /></a>
   <a href="mailto:rachitchheda16@gmail.com"><img src="assets/btn-email.svg" height="46" alt="Email: rachitchheda16@gmail.com" /></a>
